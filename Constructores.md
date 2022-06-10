@@ -20,3 +20,8 @@ Un constructor de una subclase puede llamar a otro constructor de su superclase 
 Los constructores pueden tener cualquiera de los 4 tipos de modificadores de acceso (public, protected, default o package y private)
 
 Dentro de una clase los constructores solo pueden ser llamados por otros constructores o por métodos "static".
+
+JAVA
+
+<img width="802" alt="Captura de Pantalla 2022-06-10 a la(s) 1 05 53" src="https://user-images.githubusercontent.com/93013179/173001132-305034b3-38ce-4d24-ba11-085a3a7f4c2e.png">
+
