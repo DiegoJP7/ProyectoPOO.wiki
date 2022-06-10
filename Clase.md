@@ -14,4 +14,9 @@ Cada clase tiene asociado un código (definición de la clase), que determina:
     cómo lo hacen
 Programar orientado a objetos consiste en escribir código de clases de objetos 
 
+---------------------------------------------------------------------------------------------------------------------------
+
+Java
+
+<img width="575" alt="Captura de Pantalla 2022-06-10 a la(s) 1 02 30" src="https://user-images.githubusercontent.com/93013179/173000734-bca405a9-ba53-41df-bf9b-d766de96f176.png">
 
