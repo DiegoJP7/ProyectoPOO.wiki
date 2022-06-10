@@ -1,0 +1,22 @@
+# Constructores
+Un "constructor" es un método especial que se ejecuta en el momento que se crea un objeto de la clase (new).  Su misión es reservar memoria e inicializar las variables miembro de la clase.
+
+
+
+Debemos tener en cuenta ciertas cosas a la hora de crear un constructor:
+
+Los constructores no tienen valor de retorno, ni siquiera "void".
+
+El nombre tiene que ser el mismo que el de la clase.
+
+Una clase puede tener varios constructores, se diferencian así mismo por la cantidad de argumentos y su tipo(sobrecargados), mas adelante explicaremos lo que son métodos sobrecargados y sobrescritos.
+En caso de no poner ningún constructor, Java nos pone un por defecto (invisible), con el mismo nombre y modificador de acceso que la clase y con una sola linea de código (super()). TODAS las clases llevan constructor, ya sea explicito o implícito.
+Una cosa antes de continuar, vamos a hacer referencia a palabras claves de Java (this, super), en el siguiente post explicaremos que quiere decir, y completaremos la información que vaya dando en este post. 
+
+Un constructor de una clase puede llamar a otro constructor de la misma clase haciendo referencia con la palabra clave this. Esta palabra clave solo puede aparecer en la primera linea de código de un constructor.
+
+Un constructor de una subclase puede llamar a otro constructor de su superclase con la palabra super();
+
+Los constructores pueden tener cualquiera de los 4 tipos de modificadores de acceso (public, protected, default o package y private)
+
+Dentro de una clase los constructores solo pueden ser llamados por otros constructores o por métodos "static".
